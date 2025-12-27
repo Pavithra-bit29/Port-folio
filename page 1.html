@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pavithra R | Portfolio</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Segoe UI", sans-serif;
+        }
+
+        body {
+            background: #f8fafc; /* light background */
+            color: #1f2937; /* dark text */
+        }
+
+        /* NAVBAR */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #1e3a8a; /* dark blue */
+        }
+
+        .logo span {
+            color: #2563eb; /* blue accent */
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #1f2937; /* dark text */
+            font-size: 16px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: #2563eb; /* blue accent on hover */
+        }
+
+        /* HERO SECTION */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .hero-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 0 8%;
+            max-width: 800px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        .hero-content h1 span {
+            color: #2563eb; /* blue accent */
+        }
+
+        .hero-content h2 {
+            font-size: 24px;
+            font-weight: 500;
+            color: #64748b; /* grayish text */
+            margin-bottom: 20px;
+        }
+
+        .hero-content p {
+            font-size: 17px;
+            line-height: 1.6;
+            color: #475569; /* medium gray */
+            margin-bottom: 35px;
+        }
+
+        /* BUTTONS */
+        .buttons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 12px 26px;
+            border-radius: 6px;
+            font-size: 15px;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+
+        .primary {
+            background: #2563eb; /* blue */
+            color: #f8fafc; /* light text */
+        }
+
+        .primary:hover {
+            background: #1e40af; /* darker blue */
+        }
+
+        .secondary {
+            border: 1px solid #2563eb;
+            color: #2563eb;
+        }
+
+        .secondary:hover {
+            background: #2563eb;
+            color: #f8fafc;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .hero-content h1 {
+                font-size: 36px;
+            }
+
+            .hero-content h2 {
+                font-size: 20px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="hero">
+    <nav class="navbar">
+        <h2 class="logo">Pavithra<span></span></h2>
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="page 2.html">About</a></li>
+            <li><a href="page 3.html">Skill</a></li>
+            <li><a href="page 4.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="hero-content">
+        <h1>Hello, I'm <span>Pavithra R</span></h1>
+        <h2>Student</h2>
+        <p>
+            Computer Science Engineering Undergraduate focused on
+            Web Development, AI and Real-Time Applications.
+        </p>
+
+        <div class="buttons">
+            <a href="Resume - Pavithra R..pdf" class="btn secondary">Download Resume</a>
+        </div>
+    </div>
+</header>
+
+</body>
+</html>
